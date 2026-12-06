@@ -11,3 +11,6 @@
 
 [h2]Compatibility[/h2]
 Made for the Genesis Mod Pack and its Combat Extended edition, and included in both. Safe to add to an existing save.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
