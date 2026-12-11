@@ -5,6 +5,7 @@
     <li>Common</li>
     <li IfModActive="ferny.noderesearch">Common/Mods/NodeResearch</li>
     <li IfModActiveAll="ludeon.rimworld.biotech,neronix17.hd.pawns,me.hdsimplecuteface2">Common/Mods/SimpleHDFaceReplace2</li>
+    <li IfModActiveAll="rosalina.cuddly.throatpie,vanillaexpanded.vfesecurity">Common/Mods/WeaponRangeRebalance</li>
     <li>1.6</li>
   </v1.6>
   <v1.7>
@@ -12,6 +13,7 @@
     <li>Common</li>
     <li IfModActive="ferny.noderesearch">Common/Mods/NodeResearch</li>
     <li IfModActiveAll="ludeon.rimworld.biotech,neronix17.hd.pawns,me.hdsimplecuteface2">Common/Mods/SimpleHDFaceReplace2</li>
+    <li IfModActiveAll="rosalina.cuddly.throatpie,vanillaexpanded.vfesecurity">Common/Mods/WeaponRangeRebalance</li>
     <li>1.7</li>
   </v1.7>
 </loadFolders>
