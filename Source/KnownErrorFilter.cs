@@ -9,7 +9,7 @@ namespace GenesisPatches
         // Each entry: every fragment must appear in the message. Remove an entry once its mod is fixed.
         private static readonly string[][] KnownErrors =
         {
-            // Better Architect Menu gates its Vehicle Map Framework folder with IfModActiveAny, which RimWorld ignores (reported to ferny, 261116)
+            // Better Architect Menu gates its Vehicle Map Framework folder with IfModActiveAny, which RimWorld ignores (261116)
             new[] { "Better Architect Menu", "DesignationCategoryDef", "VMF_VehicleMap" },
             // TD Find Lib - Continued looks for a Float Sub-Menus compatibility assembly that it doesn't ship (261115)
             new[] { "Float Sub-Menu is installed, but TD Compatibility for it isn't" },
@@ -37,7 +37,6 @@ namespace GenesisPatches
             return false;
         }
 
-        // The first entry whose fragments all appear in the message, or null
         private static string[]? Match(string text)
         {
             foreach (var fragments in KnownErrors)
