@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Vanilla Pawns Retextured swaps these genes for one full-face eye node, which Simple HD Face Replace 2 then draws its single-eye textures across; this restores the two anchored eyes it expects. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/GeneDef[defName="Eyes_Red"]/renderNodeProperties</xpath>
+    <value>
+      <renderNodeProperties>
+        <li Class="SimpleHDFaceReplace.PawnRenderNodeProperties_EyeHeadType">
+          <texPath>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male</texPath>
+          <texPathFemale>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female</texPathFemale>
+          <anchorTag>RightEye</anchorTag>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <parentTagDef>Head</parentTagDef>
+          <drawSize>0.2</drawSize>
+          <side>Right</side>
+          <drawData>
+            <defaultData>
+              <layer>54</layer>
+              <offset>(0, 0, -0.25)</offset>
+            </defaultData>
+          </drawData>
+          <headTypeGraphicPaths>
+            <Female_AverageWide>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_AverageWide</Female_AverageWide>
+            <Female_NarrowNormal>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_NarrowNormal</Female_NarrowNormal>
+            <Female_NarrowPointy>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_NarrowPointy</Female_NarrowPointy>
+            <Female_NarrowWide>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_NarrowWide</Female_NarrowWide>
+            <SimpleHeads_Female_Gaunt_Average>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Gaunt</SimpleHeads_Female_Gaunt_Average>
+            <SimpleHeads_Female_Gaunt_Narrow>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Gaunt</SimpleHeads_Female_Gaunt_Narrow>
+            <SimpleHeads_Female_Cocky>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Cocky</SimpleHeads_Female_Cocky>
+            <SimpleHeads_Female_Cool>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Cool</SimpleHeads_Female_Cool>
+            <SimpleHeads_Female_Peppy>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Peppy</SimpleHeads_Female_Peppy>
+            <SimpleHeads_Female_Weary>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Weary</SimpleHeads_Female_Weary>
+            <Male_AverageWide>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_AverageWide</Male_AverageWide>
+            <Male_NarrowNormal>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_NarrowNormal</Male_NarrowNormal>
+            <Male_NarrowPointy>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_NarrowPointy</Male_NarrowPointy>
+            <Male_NarrowWide>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_NarrowWide</Male_NarrowWide>
+            <SimpleHeads_Male_Cocky>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Cocky</SimpleHeads_Male_Cocky>
+            <SimpleHeads_Male_Cool>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Cool</SimpleHeads_Male_Cool>
+            <SimpleHeads_Male_Peppy>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Peppy</SimpleHeads_Male_Peppy>
+            <SimpleHeads_Male_Weary>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Weary</SimpleHeads_Male_Weary>
+            <Gaunt>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Gaunt</Gaunt>
+            <Furskin_Average1>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Average1>
+            <Furskin_Average2>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Average2>
+            <Furskin_Average3>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Average3>
+            <Furskin_Narrow1>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Narrow1>
+            <Furskin_Narrow2>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Narrow2>
+            <Furskin_Narrow3>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Narrow3>
+            <Furskin_Heavy1>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Heavy1>
+            <Furskin_Heavy2>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Heavy2>
+            <Furskin_Heavy3>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Heavy3>
+            <Furskin_Gaunt>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Gaunt>
+            <VRE_Elongated_Fur>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</VRE_Elongated_Fur>
+            <VRE_Elongated_Female_Average>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_ElongatedHead</VRE_Elongated_Female_Average>
+            <VRE_Elongated_Female_Scaly>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_ElongatedHead</VRE_Elongated_Female_Scaly>
+            <VRE_Elongated_Male_Average>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_ElongatedHead</VRE_Elongated_Male_Average>
+            <VRE_Elongated_Male_Scaly>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_ElongatedHead</VRE_Elongated_Male_Scaly>
+          </headTypeGraphicPaths>
+          <childOffsetEast>(0.1125, 0, 0.1925)</childOffsetEast>
+          <childOffsetSouth>(0.07, 0, 0.195)</childOffsetSouth>
+          <babyOffsetEast>(0.07, 0, 0.21)</babyOffsetEast>
+          <babyOffsetSouth>(0.06, 0, 0.23)</babyOffsetSouth>
+        </li>
+        <li Class="SimpleHDFaceReplace.PawnRenderNodeProperties_EyeHeadType">
+          <texPath>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male</texPath>
+          <texPathFemale>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female</texPathFemale>
+          <anchorTag>LeftEye</anchorTag>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <parentTagDef>Head</parentTagDef>
+          <drawSize>0.2</drawSize>
+          <side>Left</side>
+          <drawData>
+            <defaultData>
+              <layer>54</layer>
+              <offset>(0, 0, -0.25)</offset>
+              <flip>true</flip>
+            </defaultData>
+            <dataWest>
+              <flip>false</flip>
+            </dataWest>
+          </drawData>
+          <headTypeGraphicPaths>
+            <Female_AverageWide>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_AverageWide</Female_AverageWide>
+            <Female_NarrowNormal>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_NarrowNormal</Female_NarrowNormal>
+            <Female_NarrowPointy>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_NarrowPointy</Female_NarrowPointy>
+            <Female_NarrowWide>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_NarrowWide</Female_NarrowWide>
+            <SimpleHeads_Female_Gaunt_Average>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Gaunt</SimpleHeads_Female_Gaunt_Average>
+            <SimpleHeads_Female_Gaunt_Narrow>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Gaunt</SimpleHeads_Female_Gaunt_Narrow>
+            <SimpleHeads_Female_Cocky>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Cocky</SimpleHeads_Female_Cocky>
+            <SimpleHeads_Female_Cool>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Cool</SimpleHeads_Female_Cool>
+            <SimpleHeads_Female_Peppy>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Peppy</SimpleHeads_Female_Peppy>
+            <SimpleHeads_Female_Weary>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Weary</SimpleHeads_Female_Weary>
+            <Male_AverageWide>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_AverageWide</Male_AverageWide>
+            <Male_NarrowNormal>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_NarrowNormal</Male_NarrowNormal>
+            <Male_NarrowPointy>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_NarrowPointy</Male_NarrowPointy>
+            <Male_NarrowWide>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_NarrowWide</Male_NarrowWide>
+            <SimpleHeads_Male_Cocky>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Cocky</SimpleHeads_Male_Cocky>
+            <SimpleHeads_Male_Cool>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Cool</SimpleHeads_Male_Cool>
+            <SimpleHeads_Male_Peppy>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Peppy</SimpleHeads_Male_Peppy>
+            <SimpleHeads_Male_Weary>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Weary</SimpleHeads_Male_Weary>
+            <Gaunt>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Gaunt</Gaunt>
+            <Furskin_Average1>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Average1>
+            <Furskin_Average2>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Average2>
+            <Furskin_Average3>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Average3>
+            <Furskin_Narrow1>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Narrow1>
+            <Furskin_Narrow2>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Narrow2>
+            <Furskin_Narrow3>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Narrow3>
+            <Furskin_Heavy1>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Heavy1>
+            <Furskin_Heavy2>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Heavy2>
+            <Furskin_Heavy3>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_Furskin</Furskin_Heavy3>
+            <Furskin_Gaunt>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</Furskin_Gaunt>
+            <VRE_Elongated_Fur>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_Furskin</VRE_Elongated_Fur>
+            <VRE_Elongated_Female_Average>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_ElongatedHead</VRE_Elongated_Female_Average>
+            <VRE_Elongated_Female_Scaly>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Female/RedEyes_Female_ElongatedHead</VRE_Elongated_Female_Scaly>
+            <VRE_Elongated_Male_Average>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_ElongatedHead</VRE_Elongated_Male_Average>
+            <VRE_Elongated_Male_Scaly>Things/Pawn/Humanlike/HeadAttachments/RedEyes/Male/RedEyes_Male_ElongatedHead</VRE_Elongated_Male_Scaly>
+          </headTypeGraphicPaths>
+          <childOffsetEast>(0.1125, 0, 0.1925)</childOffsetEast>
+          <childOffsetSouth>(0.07, 0, 0.195)</childOffsetSouth>
+          <babyOffsetEast>(0.07, 0, 0.21)</babyOffsetEast>
+          <babyOffsetSouth>(0.06, 0, 0.23)</babyOffsetSouth>
+        </li>
+      </renderNodeProperties>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/GeneDef[defName="Eyes_Gray"]/renderNodeProperties</xpath>
+    <value>
+      <renderNodeProperties>
+        <li Class="SimpleHDFaceReplace.PawnRenderNodeProperties_EyeHeadType">
+          <texPath>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male</texPath>
+          <texPathFemale>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female</texPathFemale>
+          <anchorTag>RightEye</anchorTag>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <parentTagDef>Head</parentTagDef>
+          <drawSize>0.2</drawSize>
+          <side>Right</side>
+          <drawData>
+            <defaultData>
+              <layer>54</layer>
+              <offset>(0, 0, -0.25)</offset>
+            </defaultData>
+          </drawData>
+          <headTypeGraphicPaths>
+            <Female_AverageWide>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_AverageWide</Female_AverageWide>
+            <Female_NarrowNormal>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_NarrowNormal</Female_NarrowNormal>
+            <Female_NarrowPointy>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_NarrowPointy</Female_NarrowPointy>
+            <Female_NarrowWide>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_NarrowWide</Female_NarrowWide>
+            <SimpleHeads_Female_Gaunt_Average>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Gaunt</SimpleHeads_Female_Gaunt_Average>
+            <SimpleHeads_Female_Gaunt_Narrow>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Gaunt</SimpleHeads_Female_Gaunt_Narrow>
+            <SimpleHeads_Female_Cocky>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Cocky</SimpleHeads_Female_Cocky>
+            <SimpleHeads_Female_Cool>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Cool</SimpleHeads_Female_Cool>
+            <SimpleHeads_Female_Peppy>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Peppy</SimpleHeads_Female_Peppy>
+            <SimpleHeads_Female_Weary>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Weary</SimpleHeads_Female_Weary>
+            <Male_AverageWide>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_AverageWide</Male_AverageWide>
+            <Male_NarrowNormal>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_NarrowNormal</Male_NarrowNormal>
+            <Male_NarrowPointy>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_NarrowPointy</Male_NarrowPointy>
+            <Male_NarrowWide>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_NarrowWide</Male_NarrowWide>
+            <SimpleHeads_Male_Cocky>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Cocky</SimpleHeads_Male_Cocky>
+            <SimpleHeads_Male_Cool>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Cool</SimpleHeads_Male_Cool>
+            <SimpleHeads_Male_Peppy>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Peppy</SimpleHeads_Male_Peppy>
+            <SimpleHeads_Male_Weary>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Weary</SimpleHeads_Male_Weary>
+            <Gaunt>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Gaunt</Gaunt>
+            <Furskin_Average1>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Average1>
+            <Furskin_Average2>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Average2>
+            <Furskin_Average3>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Average3>
+            <Furskin_Narrow1>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Narrow1>
+            <Furskin_Narrow2>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Narrow2>
+            <Furskin_Narrow3>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Narrow3>
+            <Furskin_Heavy1>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Heavy1>
+            <Furskin_Heavy2>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Heavy2>
+            <Furskin_Heavy3>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Heavy3>
+            <Furskin_Gaunt>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Gaunt>
+            <VRE_Elongated_Fur>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</VRE_Elongated_Fur>
+            <VRE_Elongated_Female_Average>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_ElongatedHead</VRE_Elongated_Female_Average>
+            <VRE_Elongated_Female_Scaly>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_ElongatedHead</VRE_Elongated_Female_Scaly>
+            <VRE_Elongated_Male_Average>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_ElongatedHead</VRE_Elongated_Male_Average>
+            <VRE_Elongated_Male_Scaly>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_ElongatedHead</VRE_Elongated_Male_Scaly>
+          </headTypeGraphicPaths>
+          <childOffsetEast>(0.1125, 0, 0.1925)</childOffsetEast>
+          <childOffsetSouth>(0.07, 0, 0.195)</childOffsetSouth>
+          <babyOffsetEast>(0.07, 0, 0.21)</babyOffsetEast>
+          <babyOffsetSouth>(0.06, 0, 0.23)</babyOffsetSouth>
+        </li>
+        <li Class="SimpleHDFaceReplace.PawnRenderNodeProperties_EyeHeadType">
+          <texPath>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male</texPath>
+          <texPathFemale>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female</texPathFemale>
+          <anchorTag>LeftEye</anchorTag>
+          <rotDrawMode>Fresh, Rotting</rotDrawMode>
+          <parentTagDef>Head</parentTagDef>
+          <drawSize>0.2</drawSize>
+          <side>Left</side>
+          <drawData>
+            <defaultData>
+              <layer>54</layer>
+              <offset>(0, 0, -0.25)</offset>
+              <flip>true</flip>
+            </defaultData>
+            <dataWest>
+              <flip>false</flip>
+            </dataWest>
+          </drawData>
+          <headTypeGraphicPaths>
+            <Female_AverageWide>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_AverageWide</Female_AverageWide>
+            <Female_NarrowNormal>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_NarrowNormal</Female_NarrowNormal>
+            <Female_NarrowPointy>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_NarrowPointy</Female_NarrowPointy>
+            <Female_NarrowWide>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_NarrowWide</Female_NarrowWide>
+            <SimpleHeads_Female_Gaunt_Average>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Gaunt</SimpleHeads_Female_Gaunt_Average>
+            <SimpleHeads_Female_Gaunt_Narrow>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Gaunt</SimpleHeads_Female_Gaunt_Narrow>
+            <SimpleHeads_Female_Cocky>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Cocky</SimpleHeads_Female_Cocky>
+            <SimpleHeads_Female_Cool>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Cool</SimpleHeads_Female_Cool>
+            <SimpleHeads_Female_Peppy>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Peppy</SimpleHeads_Female_Peppy>
+            <SimpleHeads_Female_Weary>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Weary</SimpleHeads_Female_Weary>
+            <Male_AverageWide>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_AverageWide</Male_AverageWide>
+            <Male_NarrowNormal>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_NarrowNormal</Male_NarrowNormal>
+            <Male_NarrowPointy>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_NarrowPointy</Male_NarrowPointy>
+            <Male_NarrowWide>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_NarrowWide</Male_NarrowWide>
+            <SimpleHeads_Male_Cocky>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Cocky</SimpleHeads_Male_Cocky>
+            <SimpleHeads_Male_Cool>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Cool</SimpleHeads_Male_Cool>
+            <SimpleHeads_Male_Peppy>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Peppy</SimpleHeads_Male_Peppy>
+            <SimpleHeads_Male_Weary>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Weary</SimpleHeads_Male_Weary>
+            <Gaunt>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Gaunt</Gaunt>
+            <Furskin_Average1>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Average1>
+            <Furskin_Average2>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Average2>
+            <Furskin_Average3>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Average3>
+            <Furskin_Narrow1>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Narrow1>
+            <Furskin_Narrow2>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Narrow2>
+            <Furskin_Narrow3>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Narrow3>
+            <Furskin_Heavy1>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Heavy1>
+            <Furskin_Heavy2>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Heavy2>
+            <Furskin_Heavy3>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_Furskin</Furskin_Heavy3>
+            <Furskin_Gaunt>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</Furskin_Gaunt>
+            <VRE_Elongated_Fur>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_Furskin</VRE_Elongated_Fur>
+            <VRE_Elongated_Female_Average>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_ElongatedHead</VRE_Elongated_Female_Average>
+            <VRE_Elongated_Female_Scaly>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Female/GrayEyes_Female_ElongatedHead</VRE_Elongated_Female_Scaly>
+            <VRE_Elongated_Male_Average>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_ElongatedHead</VRE_Elongated_Male_Average>
+            <VRE_Elongated_Male_Scaly>Things/Pawn/Humanlike/HeadAttachments/GrayEyes/Male/GrayEyes_Male_ElongatedHead</VRE_Elongated_Male_Scaly>
+          </headTypeGraphicPaths>
+          <childOffsetEast>(0.1125, 0, 0.1925)</childOffsetEast>
+          <childOffsetSouth>(0.07, 0, 0.195)</childOffsetSouth>
+          <babyOffsetEast>(0.07, 0, 0.21)</babyOffsetEast>
+          <babyOffsetSouth>(0.06, 0, 0.23)</babyOffsetSouth>
+        </li>
+      </renderNodeProperties>
+    </value>
+  </Operation>
+</Patch>
