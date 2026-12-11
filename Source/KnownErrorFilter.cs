@@ -13,6 +13,9 @@ namespace GenesisPatches
             (new[] { "nuff.AutoPatcherCombatExtended.DefDataHolder.StartNewLogEntry" }, null),
             // RimMarket re-spaces the research tree at startup, before Research: Organized lays it out (261211)
             (new[] { "Couldn't relax research project coordinates apart" }, "RimMarket.Compat.ResearchNodePlacer"),
+            // Weapon Range Rebalance for Combat Extended expects a CE verb on the tesla blaster; Genesis Patches applies the ranges it skips (261211)
+            (new[] { "[Weapon Range Rebalance for Combat Extended", "Gun_TeslaBlaster", "Failed to find a node with the given xpath" }, null),
+            (new[] { "[Weapon Range Rebalance for Combat Extended]", "PatchOperationFindMod(Vanilla Furniture Expanded - Security) failed" }, null),
         };
 
         // Set only while this call logs its info line, so a re-entered Log.Error passes through; reset in finally
