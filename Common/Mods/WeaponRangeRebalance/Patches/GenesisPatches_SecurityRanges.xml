@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Weapon Range Rebalance for Combat Extended's ranges for these turrets, which it skips because Combat Extended leaves the tesla blaster on its vanilla verb. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Gun_TeslaBlaster"]/verbs/li/range</xpath>
+    <value>
+      <range>55.9</range>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VFES_ComplexHeavyIncinerator_Top"]/verbs/li[verbClass="CombatExtended.Verb_ShootCE"]/range</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="VFES_ComplexHeavyIncinerator_Top"]/verbs/li[verbClass="CombatExtended.Verb_ShootCE"]/range</xpath>
+      <value>
+        <range>35.9</range>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VFES_ComplexGraserCannon_Top"]/verbs/li[verbClass="Verb_ShootBeam"]/range</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="VFES_ComplexGraserCannon_Top"]/verbs/li[verbClass="Verb_ShootBeam"]/range</xpath>
+      <value>
+        <range>37.9</range>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VFES_Gun_NonLethalTurret"]/verbs/li[verbClass="CombatExtended.Verb_ShootCE"]/range</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="VFES_Gun_NonLethalTurret"]/verbs/li[verbClass="CombatExtended.Verb_ShootCE"]/range</xpath>
+      <value>
+        <range>31.9</range>
+      </value>
+    </match>
+  </Operation>
+</Patch>
