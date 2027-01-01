@@ -3,6 +3,7 @@
   <v1.6>
     <li>/</li>
     <li>Common</li>
+    <li IfModActive="sarg.alphacrafts" IfModNotActive="ferny.temporarypatches">Common/Mods/AlphaCrafts</li>
     <li IfModActive="ferny.noderesearch">Common/Mods/NodeResearch</li>
     <li IfModActiveAll="ludeon.rimworld.biotech,neronix17.hd.pawns,me.hdsimplecuteface2">Common/Mods/SimpleHDFaceReplace2</li>
     <li IfModActiveAll="rosalina.cuddly.throatpie,vanillaexpanded.vfesecurity">Common/Mods/WeaponRangeRebalance</li>
@@ -11,6 +12,9 @@
   <v1.7>
     <li>/</li>
     <li>Common</li>
+    <li IfModActive="sarg.alphacrafts" IfModNotActive="ferny.temporarypatches">Common/Mods/AlphaCrafts</li>
+    <li IfModActive="rosaline.buffsandnerfs">Common/Mods/BuffsAndNerfs</li>
+    <li IfModActiveAll="rosaline.genericammoexperience,vanillaexpanded.vmemese">Common/Mods/GenericAmmoExperienceMemesAndStructures</li>
     <li IfModActive="ferny.noderesearch">Common/Mods/NodeResearch</li>
     <li IfModActiveAll="ludeon.rimworld.biotech,neronix17.hd.pawns,me.hdsimplecuteface2">Common/Mods/SimpleHDFaceReplace2</li>
     <li IfModActiveAll="rosalina.cuddly.throatpie,vanillaexpanded.vfesecurity">Common/Mods/WeaponRangeRebalance</li>

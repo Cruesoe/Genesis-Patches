@@ -1,5 +1,4 @@
 using HarmonyLib;
-using RimWorld;
 using Verse;
 
 namespace GenesisPatches
@@ -16,9 +15,8 @@ namespace GenesisPatches
             harmony.Patch(
                 AccessTools.Method(typeof(Log), nameof(Log.Warning), new[] { typeof(string) }),
                 prefix: new HarmonyMethod(typeof(KnownErrorFilter), nameof(KnownErrorFilter.Prefix)));
-            harmony.Patch(
-                AccessTools.Method(typeof(Alert_NeedResearchBench), nameof(Alert_NeedResearchBench.GetReport)),
-                postfix: new HarmonyMethod(typeof(ResearchBenchAlertFilter), nameof(ResearchBenchAlertFilter.Postfix)));
+            ResearchBenchAlertFilter.Apply(harmony);
+            OrbitalMapExitGrid.Apply(harmony);
 #if RIMWORLD_1_7
             LetterStackCleanerMouseButtons.Apply(harmony);
 #endif
