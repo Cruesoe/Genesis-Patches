@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- The Generic Ammo Experience removes the light SMG but leaves Memes and Structures' two styles for it. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[not(ThingDef[defName="VWE_Gun_LightSMG"])]/StyleCategoryDef[defName="VME_Corporate" or defName="VME_Authoritarian"]/thingDefStyles/li[thingDef="VWE_Gun_LightSMG"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs[not(ThingDef[defName="VWE_Gun_LightSMG"])]/StyleCategoryDef[defName="VME_Corporate" or defName="VME_Authoritarian"]/thingDefStyles/li[thingDef="VWE_Gun_LightSMG"]</xpath>
+    </match>
+  </Operation>
+</Patch>

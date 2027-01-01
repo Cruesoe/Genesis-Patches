@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Alpha Crafts adds its artisan products to outlander, orbital and Empire traders only; let tribal settlements, bulk goods traders and shaman merchants buy them too -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Base_Neolithic_Standard" or defName="Caravan_Neolithic_BulkGoods" or defName="Caravan_Neolithic_ShamanMerchant"]/stockGenerators</xpath>
+    <value>
+      <li Class="AlphaCrafts.StockGenerator_BuyCategory">
+        <category>AC_ArtisanProducts</category>
+      </li>
+    </value>
+  </Operation>
+</Patch>

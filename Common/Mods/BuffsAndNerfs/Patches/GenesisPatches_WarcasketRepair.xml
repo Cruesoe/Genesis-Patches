@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Buffs 'n Nerfs names its warcasket repair class with an old namespace, so the hediff has no working class. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/HediffDef[defName="SEX_WarcasketRepairing"]/hediffClass[text()="SexWithRosaline.Hediff_RepairWarcasketApparel"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[defName="SEX_WarcasketRepairing"]/hediffClass[text()="SexWithRosaline.Hediff_RepairWarcasketApparel"]</xpath>
+      <value>
+        <hediffClass>BuffsAndNerfs.Hediff_RepairWarcasketApparel</hediffClass>
+      </value>
+    </match>
+  </Operation>
+</Patch>
